@@ -1416,7 +1416,7 @@
   &none     &m_warpd_hint  &none  &none            &none                  &kp PLUS        &kp MINUS        &kp DQT    &kp COLON      &kp SEMI
   &kp LALT  &kp LCTRL      &none  &none            &none                  &kp UNDERSCORE  &kp BACKSPACE    &mm_comma  &mm_dot        &kp ASTERISK
   &none     &none          &none  &none            &none                  &kp QMARK       &kp EXCLAMATION  &kp SQT    &kp AMPERSAND  &kp TILDE
-                                  &tp LSHFT SPACE  &none  &none    &none  &none           &none
+                                  &tp LSHFT SPACE  &none  &none    &none  &kp PERCENT     &none
             >;
 
             display-name = "EXT";
